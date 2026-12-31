@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Aurex Trade</string>
+    <string name="brand_tagline">Institutional Multi-Asset Precision</string>
+    <string name="demo_mode_banner">PAPER TRADING · SIMULATED ENVIRONMENT</string>
+    <string name="real_mode_banner">LIVE PREVIEW · REAL MONEY EXECUTION LOCKED</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_markets">Markets</string>
+    <string name="nav_trade">Trade</string>
+    <string name="nav_assets">Assets</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_deposit">Deposit</string>
+    <string name="action_withdraw">Withdraw</string>
+    <string name="action_transfer">Transfer</string>
+    <string name="action_buy">Buy</string>
+    <string name="action_sell">Sell</string>
+    <string name="action_p2p">P2P</string>
+    <string name="action_earn">Earn</string>
+    <string name="action_convert">Convert</string>
+    <string name="error_insufficient_balance">Insufficient available balance for this order.</string>
+    <string name="error_invalid_amount">Please enter a valid amount greater than zero.</string>
+    <string name="order_placed_success">Order Executed Successfully</string>
+</resources>

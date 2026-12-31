@@ -1,0 +1,6 @@
+{
+  "name": "Aurex Trade",
+  "description": "Premium multi-asset mobile trading platform featuring Spot Crypto, Perpetual Futures, Stocks, Forex, Binary Options, interactive TradingView-style charts, P2P Marketplace, Earn, and Multi-Asset Wallets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
